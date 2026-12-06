@@ -43,3 +43,8 @@ python -m http.server 8000
 ## 文件说明
 
 纯静态 HTML，没有构建步骤，没有第三方依赖。所有代码都写在单个 HTML 文件里，方便逐段抄写和修改。
+## License
+
+## Copyright (c) 2026 [Nektropy]
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
