@@ -47,6 +47,6 @@ python -m http.server 8000
 
 ## License
 
-Copyright (c) 2026 [Nektropy]
+Copyright (c) 2026 Nektropy
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
